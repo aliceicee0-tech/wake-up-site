@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wake Up — Le réveil qui te fait vraiment te lever | Madagascar</title>
-  <meta name="description" content="Wake Up : le réveil intelligent à missions. L'alarme ne s'éteint qu'après avoir réussi une mission (calcul, marche, mémoire…). Streak, classement, paiement MVola. Essai gratuit 1 mois." />
-  <meta name="theme-color" content="#0B1220" />
+  <title>wakeuperly.com — Wake Up · Le réveil à défis qui refuse le snooze</title>
+  <meta name="description" content="Wake Up (wakeuperly.com) : le réveil Android à missions. L'alarme ne s'arrête qu'après un défi réussi (Réflexe Éclair, calcul, marche, mémoire). Essai 1 mois offert, puis 5 000 Ar/mois via MVola." />
+  <meta name="theme-color" content="#FFFFFF" />
 
-  <!-- Open Graph / réseaux -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wakeuperly.com/" />
-  <meta property="og:title" content="Wake Up — Réveille-toi. Garde ta flamme." />
-  <meta property="og:description" content="Le réveil qui ne s'éteint que si tu te lèves vraiment. Missions, streak, classement. Essai gratuit 1 mois." />
+  <meta property="og:title" content="Wake Up — Coupe l'alarme en gagnant ta mission" />
+  <meta property="og:description" content="6 mini-jeux de réveil dont Réflexe Éclair. Alarme native Android, chaîne quotidienne, classement des flammes, paiement MVola." />
   <meta property="og:image" content="https://wakeuperly.com/assets/icon.png" />
   <meta property="og:locale" content="fr_FR" />
 
@@ -19,14 +18,12 @@
   <link rel="apple-touch-icon" href="assets/icon.png" />
   <link rel="canonical" href="https://wakeuperly.com/" />
 
-  <!-- Polices : Sora (titres) + Inter (texte) + IBM Plex Mono (reçu, chiffres) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 
-  <!-- Données structurées pour Google -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,498 +31,481 @@
     "name": "Wake Up",
     "operatingSystem": "Android",
     "applicationCategory": "LifestyleApplication",
-    "description": "Réveil intelligent à missions : l'alarme ne s'éteint qu'après une mission réussie.",
-    "offers": { "@type": "Offer", "price": "5000", "priceCurrency": "MGA", "description": "Premium 5 000 Ar/mois via MVola — essai gratuit 1 mois" }
+    "description": "Réveil Android à missions : l'alarme ne s'éteint qu'après un défi réussi.",
+    "offers": { "@type": "Offer", "price": "5000", "priceCurrency": "MGA", "description": "Premium 5 000 Ar/mois via MVola — essai 1 mois offert" }
   }
   </script>
 </head>
 <body>
-  <!-- ══════════════════════ NAVIGATION ══════════════════════ -->
-  <header class="nav" id="nav">
+  <!-- ══════════ NAVIGATION FLOTTANTE (STYLE UNLOCKT) ══════════ -->
+  <header class="nav-wrap" id="nav">
     <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Wake Up — accueil">
-        <svg class="brand-flamy" viewBox="0 0 120 120" aria-hidden="true">
+      <a class="brand" href="#top" aria-label="wakeuperly.com — accueil">
+        <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
           <defs>
             <linearGradient id="brand-grad" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#DBEAFE"/>
-              <stop offset="45%" stop-color="#60A5FA"/>
-              <stop offset="100%" stop-color="#2563EB"/>
+              <stop offset="50%" stop-color="#3B82F6"/>
+              <stop offset="100%" stop-color="#1D4ED8"/>
             </linearGradient>
           </defs>
-          <path d="M60 6 C 66 22 78 28 84 40 C 90 52 94 60 94 72 C 94 92 79 104 60 104 C 41 104 26 92 26 72 C 26 60 30 52 36 40 C 42 28 54 22 60 6 Z" fill="url(#brand-grad)"/>
-          <path d="M60 32 C 66 44 78 50 78 64 C 78 78 70 88 60 88 C 50 88 42 78 42 64 C 42 50 54 44 60 32 Z" fill="#EFF6FF" fill-opacity="0.4"/>
+          <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="url(#brand-grad)"/>
         </svg>
-        <span>Wake&nbsp;Up</span>
+        <span>wakeuperly.com</span>
       </a>
 
-      <nav class="nav-links" id="nav-links" aria-label="Menu principal">
-        <a href="#comment">Comment ça marche</a>
-        <a href="#missions">Missions</a>
-        <a href="#premium">Premium</a>
-        <a href="#installer">Installer</a>
-        <a href="#faq">FAQ</a>
+      <nav class="nav-pill" aria-label="Menu principal">
+        <div class="nav-links">
+          <a href="#etapes">Comment ça marche</a>
+          <a href="#defis">Défis</a>
+          <a href="#tarif">MVola</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-version-pill" aria-label="Plateforme et version">
+          <span class="is-active">APK</span>
+          <span>v0.3.0</span>
+        </div>
+        <a class="nav-cta js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+          Télécharger
+        </a>
       </nav>
-
-      <a class="btn btn-primary btn-sm js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Télécharger
-      </a>
 
       <button class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#etapes">Comment ça marche</a>
+      <a href="#defis">Défis</a>
+      <a href="#tarif">MVola</a>
+      <a href="#faq">FAQ</a>
+      <a class="js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk" style="color: var(--green);">Télécharger l'APK</a>
+    </div>
   </header>
 
   <main id="top">
-
-  <!-- ══════════════════════ HERO ══════════════════════ -->
-  <section class="hero">
-    <div class="stars" aria-hidden="true"></div>
-    <div class="stars stars--far" aria-hidden="true"></div>
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-word" aria-hidden="true">WAKE&nbsp;UP</div>
-
-    <div class="container hero-grid">
-      <div class="hero-copy reveal">
-        <div class="hero-badge">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          v0.2.3 · Android · APK
+    <!-- ══════════ HERO À CARTES ORBITALES ══════════ -->
+    <section class="hero">
+      <div class="hero-orbit">
+        <!-- 6 cartes flottantes autour du titre central -->
+        <div class="orbit-card orbit-card--blurred pos-tl" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label">Alarme armée</div>
+          <div class="orbit-mini-val mono">06:30</div>
+          <div class="orbit-mini-sub">Dans 7 h 42</div>
         </div>
 
-        <h1>
-          Réveille-toi.<br />
-          <span class="grad-text">Garde ta flamme.</span>
-        </h1>
-
-        <p class="hero-sub">
-          Pas de snooze à l'infini. Pas de « encore 9 minutes ».
-          L'alarme sonne, tu fais la mission, elle s'éteint — et ton
-          streak grandit. Cruel&nbsp;? Un peu. Efficace&nbsp;? Beaucoup.
-        </p>
-
-        <div class="hero-ctas">
-          <a class="btn btn-primary btn-lg js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
-            <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Télécharger l'APK · gratuit
-          </a>
-          <a class="btn btn-ghost btn-lg" href="#premium">Essai 1 mois offert</a>
+        <div class="orbit-card orbit-card--ember pos-ml" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label">Nouveau défi</div>
+          <div class="orbit-mini-val">RÉFLEXE</div>
+          <div class="orbit-mini-sub mono">450 – 900 ms</div>
         </div>
 
-        <ul class="hero-points">
-          <li>
-            <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.7 21a2 2 0 0 1-3.4 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Sonne même app fermée &amp; écran verrouillé
-          </li>
-          <li>
-            <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="13" cy="4" r="1.8" stroke="currentColor" stroke-width="2"/><path d="M13 5.8v4.4l3 2.2 1 4.6M13 10.2l-3.2 2.4-1.3 4.4M12.4 7.6l-2.8 2-1.6 3M13.6 7.6l3 1.6 2.2.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Seule la mission éteint l'alarme — zéro triche
-          </li>
-          <li>
-            <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="2"/><path d="M6 12h.01M18 12h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-            Paiement MVola · 5 000 Ar/mois
-          </li>
-        </ul>
-      </div>
+        <div class="orbit-card pos-bl" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label" style="color: var(--cobalt);">Classement</div>
+          <div class="orbit-mini-val mono" style="color: var(--ink);">#1</div>
+          <div class="orbit-mini-sub" style="color: var(--ink-2);">Miora · 420 flammes</div>
+        </div>
 
-      <div class="hero-flamy reveal reveal-delay-1">
-        <div class="flamy-stage">
-          <canvas id="flamy3d" aria-label="Flamy, la mascotte 3D de Wake Up — clique dessus !"></canvas>
-          <!-- Repli SVG si WebGL indisponible -->
-          <div class="flamy-fallback" id="flamy-fallback" hidden>
-            <svg viewBox="0 0 120 137" aria-hidden="true">
-              <defs>
-                <linearGradient id="fb-grad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#DBEAFE"/>
-                  <stop offset="45%" stop-color="#60A5FA"/>
-                  <stop offset="100%" stop-color="#2563EB"/>
-                </linearGradient>
-              </defs>
-              <g class="fb-bob">
-                <path d="M60 6 C 66 22 78 28 84 40 C 90 52 94 60 94 72 C 94 92 79 104 60 104 C 41 104 26 92 26 72 C 26 60 30 52 36 40 C 42 28 54 22 60 6 Z" fill="url(#fb-grad)"/>
-                <path d="M60 32 C 66 44 78 50 78 64 C 78 78 70 88 60 88 C 50 88 42 78 42 64 C 42 50 54 44 60 32 Z" fill="#EFF6FF" fill-opacity="0.4"/>
-                <ellipse cx="44" cy="66" rx="5" ry="6.5" fill="#0B1220"/>
-                <ellipse cx="76" cy="66" rx="5" ry="6.5" fill="#0B1220"/>
-                <circle cx="45.5" cy="63.5" r="1.6" fill="#fff"/>
-                <circle cx="77.5" cy="63.5" r="1.6" fill="#fff"/>
-                <ellipse cx="36" cy="78" rx="5" ry="3.4" fill="#F472B6" opacity="0.85"/>
-                <ellipse cx="84" cy="78" rx="5" ry="3.4" fill="#F472B6" opacity="0.85"/>
-              </g>
+        <div class="orbit-card orbit-card--cobalt pos-tr" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label">Chaîne active</div>
+          <div class="orbit-mini-val mono">14j</div>
+          <div class="orbit-mini-sub">Flamme Brasier</div>
+        </div>
+
+        <div class="orbit-card orbit-card--green pos-mr" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label">Sonnerie coupée</div>
+          <div class="orbit-mini-val mono">248 ms</div>
+          <div class="orbit-mini-sub">Combo ×6 réussi</div>
+        </div>
+
+        <div class="orbit-card pos-br" aria-hidden="true">
+          <span class="orbit-close">×</span>
+          <div class="orbit-mini-label">Tarif MVola</div>
+          <div class="orbit-mini-val mono" style="font-size: 1.6rem;">5 000 Ar</div>
+          <div class="orbit-mini-sub" style="color: var(--ink-2);">1 mois offert</div>
+        </div>
+
+        <div class="hero-center">
+          <div class="hero-kicker-logo">
+            <svg width="20" height="20" viewBox="0 0 120 120" aria-hidden="true">
+              <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="#2563EB"/>
             </svg>
+            <span>wakeuperly.com</span>
           </div>
-          <p class="flamy-caption">Flamy te regarde — clique sur lui&nbsp;!</p>
+
+          <h1 class="hero-title">
+            COUPE L'ALARME<br />
+            EN GAGNANT<br />
+            TA MISSION
+          </h1>
+
+          <div class="hero-buttons">
+            <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Télécharger l'APK · gratuit
+            </a>
+            <a class="btn-pill btn-pill--green" href="#demo-reflex" style="background:#51FFA0;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4.5 13.5H12L11 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+              Tester Réflexe Éclair
+            </a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Horizon d'aube : le soleil se lève sur la fin du hero -->
-    <div class="horizon" aria-hidden="true">
-      <div class="horizon-sun"></div>
-      <div class="horizon-stats">
-        <span class="mono">v0.2.3</span><i>·</i>
-        <span class="mono">Android</span><i>·</i>
-        <span class="mono">5 000 Ar/mois</span><i>·</i>
-        <span class="mono">essai 1 mois</span><i>·</i>
-        <span class="mono">made in Madagascar</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════ COMMENT ÇA MARCHE ══════════════════════ -->
-  <section class="section" id="comment">
-    <div class="container">
-      <div class="section-head section-head--left reveal">
-        <span class="eyebrow">Le principe</span>
-        <h2>Trois étapes.<br />Zéro excuse.</h2>
-      </div>
-
-      <div class="how">
-        <article class="how-row reveal">
-          <div class="how-when mono">Le soir</div>
-          <div class="how-num" aria-hidden="true">01</div>
-          <div class="how-body">
-            <h3>Arme ton alarme</h3>
-            <p>Heure, jours, mini-jeu, difficulté. Trente secondes avant de dormir — Flamy s'occupe du reste.</p>
-          </div>
-        </article>
-        <article class="how-row reveal">
-          <div class="how-when mono">Le matin</div>
-          <div class="how-num" aria-hidden="true">02</div>
-          <div class="how-body">
-            <h3>Ça sonne. Vraiment.</h3>
-            <p>Moteur d'alarme natif Android : app fermée, écran verrouillé, téléphone redémarré — ça sonne quand même.</p>
-          </div>
-        </article>
-        <article class="how-row reveal">
-          <div class="how-when mono">Et ensuite</div>
-          <div class="how-num" aria-hidden="true">03</div>
-          <div class="how-body">
-            <h3>La mission, ou rien</h3>
-            <p>Calcul, marche, mémoire… Seule la mission coupe le son. Chaque matin gagné fait grandir ton streak.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════ MISSIONS ══════════════════════ -->
-  <section class="section section-alt" id="missions">
-    <div class="container">
-      <div class="section-head section-head--left reveal">
-        <span class="eyebrow">Les mini-jeux</span>
-        <h2>Cinq façons de te réveiller,<br />une pour te surprendre.</h2>
-        <p>Choisis ta mission favorite — ou laisse le hasard décider avec « Surprise ».</p>
-      </div>
-
-      <div class="mission-grid">
-        <article class="mission-card reveal">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8.5 6.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Calcul</h3>
-          <p>Résous les opérations avant que le cerveau ne rendorme. Trois difficultés.</p>
-        </article>
-        <article class="mission-card reveal reveal-delay-1">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
-          </div>
-          <h3>Taps</h3>
-          <p>Tape l'écran 20 à 50 fois. Simple, efficace, réveil garanti.</p>
-        </article>
-        <article class="mission-card reveal reveal-delay-2">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3.5" width="6" height="17" rx="1.5" stroke="currentColor" stroke-width="2"/><path d="M5.5 8.5v7M2.5 10.5v3M18.5 8.5v7M21.5 10.5v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Secouer</h3>
-          <p>Secoue franchement le téléphone. Idéal pour chasser la somnolence.</p>
-        </article>
-        <article class="mission-card reveal">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="13" cy="4" r="1.8" stroke="currentColor" stroke-width="2"/><path d="M13 5.8v4.4l3 2.2 1 4.6M13 10.2l-3.2 2.4-1.3 4.4M12.4 7.6l-2.8 2-1.6 3M13.6 7.6l3 1.6 2.2.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </div>
-          <h3>Marche</h3>
-          <p>Le téléphone compte tes pas : lève-toi et marche. La mission anti « j'ai encore le temps ».</p>
-        </article>
-        <article class="mission-card reveal reveal-delay-1">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="4" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="13" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/></svg>
-          </div>
-          <h3>Mémoire</h3>
-          <p>Mémorise la séquence de couleurs, rejoue-la. Simon dit, version matinale.</p>
-        </article>
-        <article class="mission-card mission-card--surprise reveal reveal-delay-2">
-          <div class="mission-tape" aria-hidden="true"></div>
-          <div class="mission-icon">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          </div>
-          <h3>Surprise</h3>
-          <p>Une mission au hasard chaque matin. Tu ne sais jamais ce qui t'attend en ouvrant les yeux.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════ APERÇU APP (mockup téléphone) ══════════════════════ -->
-  <section class="section" id="apercu">
-    <div class="container split">
-      <div class="split-copy reveal">
-        <span class="eyebrow">L'app</span>
-        <h2>Pensée pour les matins<br />où tu n'es pas toi-même</h2>
-        <p class="lead">
-          Horloge géante, un seul accent bleu nuit, zéro fioriture :
-          tout doit rester lisible à 6 h du matin, un œil ouvert.
-        </p>
-        <ul class="checklist">
-          <li>Alarme native qui sonne même app tuée — pas une simple notification</li>
-          <li>Streak quotidien, meilleures séries, gels pour protéger ta flamme</li>
-          <li>Classement par flammes — dépasse tes amis, deviens la référence</li>
-          <li>Mode sombre &amp; clair, 100 % en français, Android uniquement</li>
-        </ul>
-        <a class="btn btn-primary js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">Télécharger l'APK</a>
-      </div>
-
-      <div class="phone-wrap reveal reveal-delay-1" aria-hidden="true">
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="app-status"><span class="dot dot-on"></span> ARMÉE</div>
-            <div class="app-clock">06:30</div>
-            <div class="app-days">
-              <span class="app-day app-day--on">L</span>
-              <span class="app-day app-day--on">M</span>
-              <span class="app-day app-day--on">M</span>
-              <span class="app-day app-day--on">J</span>
-              <span class="app-day app-day--on">V</span>
-            </div>
-            <div class="app-label">Mini-jeu</div>
-            <div class="app-chips">
-              <span class="app-chip">Calcul</span>
-              <span class="app-chip app-chip--on">Marche</span>
-              <span class="app-chip">Mémoire</span>
-            </div>
-            <div class="app-cta">Armer · Marche</div>
-            <div class="app-flamy">
-              <svg viewBox="0 0 120 120">
+    <!-- ══════════ STATEMENT + FLAMY 3D CENTRAL ══════════ -->
+    <section class="statement-section">
+      <div class="container">
+        <div class="statement-lock">
+          <div class="statement-word statement-word--left">ARME, SONNE, JOUE</div>
+          <div class="flamy-stage">
+            <canvas id="flamy3d" aria-label="Flamy 3D — clique sur la mascotte"></canvas>
+            <div class="flamy-fallback" id="flamy-fallback" hidden>
+              <svg viewBox="0 0 120 137" aria-hidden="true">
                 <defs>
-                  <linearGradient id="ph-grad" x1="0" y1="0" x2="0" y2="1">
+                  <linearGradient id="fb-grad" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="0%" stop-color="#DBEAFE"/>
-                    <stop offset="45%" stop-color="#60A5FA"/>
-                    <stop offset="100%" stop-color="#2563EB"/>
+                    <stop offset="50%" stop-color="#3B82F6"/>
+                    <stop offset="100%" stop-color="#1D4ED8"/>
                   </linearGradient>
                 </defs>
-                <path d="M60 6 C 66 22 78 28 84 40 C 90 52 94 60 94 72 C 94 92 79 104 60 104 C 41 104 26 92 26 72 C 26 60 30 52 36 40 C 42 28 54 22 60 6 Z" fill="url(#ph-grad)"/>
+                <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="url(#fb-grad)"/>
+                <circle cx="46" cy="64" r="5" fill="#070B12"/>
+                <circle cx="74" cy="64" r="5" fill="#070B12"/>
               </svg>
             </div>
           </div>
+          <div class="statement-word statement-word--right">ET GARDE TA FLAMME</div>
         </div>
-        <div class="phone-shadow" aria-hidden="true"></div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ══════════════════════ PREMIUM — le reçu MVola ══════════════════════ -->
-  <section class="section section-alt" id="premium">
-    <div class="container container--narrow">
-      <div class="section-head reveal">
-        <span class="eyebrow">Premium</span>
-        <h2>Le prix, affiché comme un reçu.</h2>
-        <p>Parce qu'on n'a rien à cacher : 1 mois d'essai, puis 5 000 Ar payés en MVola.</p>
-      </div>
-
-      <div class="receipt reveal">
-        <div class="receipt-paper">
-          <div class="receipt-head">
-            <svg class="receipt-flame" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <div>
-              <div class="receipt-title mono">WAKE UP — ABONNEMENT PREMIUM</div>
-              <div class="receipt-sub mono">reçu · non fiscal · sans engagement</div>
-            </div>
-          </div>
-
-          <div class="receipt-sep"></div>
-
-          <ul class="receipt-items mono">
-            <li><span>Essai gratuit au départ</span><span>1 mois — offert</span></li>
-            <li><span>Gels de streak</span><span>inclus</span></li>
-            <li><span>Missions premium (QR, puzzles)</span><span>inclus</span></li>
-            <li><span>Stats avancées &amp; badges</span><span>inclus</span></li>
-            <li><span>Soutenir un produit 100 % gasy</span><span>inclus</span></li>
-          </ul>
-
-          <div class="receipt-sep"></div>
-
-          <div class="receipt-total">
-            <span class="mono">TOTAL</span>
-            <span class="receipt-price mono">5 000 Ar<span class="receipt-per"> / mois</span></span>
-          </div>
-
-          <p class="receipt-meta">
-            Paiement MVola depuis l'app — le code se compose tout seul.
-            Résiliable quand tu veux, sans engagement ni mauvaise surprise.
-          </p>
-
-          <a class="btn btn-primary btn-lg btn-block js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">Démarrer l'essai gratuit</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════ INSTALLATION ══════════════════════ -->
-  <section class="section" id="installer">
-    <div class="container container--narrow">
-      <div class="section-head section-head--left reveal">
-        <span class="eyebrow">Installation</span>
-        <h2>Installer l'APK<br />en 3 étapes, 30 secondes</h2>
-      </div>
-
-      <ol class="install-steps">
-        <li class="reveal">
-          <span class="install-num">1</span>
-          <div>
-            <strong>Télécharge le fichier APK</strong>
-            <p>Appuie sur « Télécharger » puis patiente jusqu'à la fin du téléchargement.</p>
-          </div>
-        </li>
-        <li class="reveal reveal-delay-1">
-          <span class="install-num">2</span>
-          <div>
-            <strong>Autorise l'installation</strong>
-            <p>Android demande la permission « Installer des applis inconnues » pour ton navigateur. Accepte — c'est normal pour une app hors Play Store.</p>
-          </div>
-        </li>
-        <li class="reveal reveal-delay-2">
-          <span class="install-num">3</span>
-          <div>
-            <strong>Ouvre Wake Up et crée ton compte</strong>
-            <p>Email + mot de passe, choisis ton pseudo pour le classement. Bienvenue chez les lève-tôt.</p>
-          </div>
-        </li>
-      </ol>
-
-      <div class="install-warn reveal">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5m0 3.5v.5M10.3 3.9L2.8 17a2 2 0 0 0 1.7 3h15a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <p>
-          <strong>Un seul réflexe sécurité :</strong> télécharge l'APK uniquement
-          sur ce site officiel. Wake Up ne demande jamais ton code MVola ni de SMS
-          de confirmation — juste une référence de paiement.
+        <p class="statement-lead">
+          Parce que le bouton snooze te fait toujours rendormir.
+          <strong>Wake Up est le réveil Android conçu pour te faire vraiment sortir du lit grâce à six défis implacables.</strong>
         </p>
       </div>
+    </section>
 
-      <div class="center reveal">
-        <a class="btn btn-primary btn-lg js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
-          <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          Télécharger Wake Up
-        </a>
+    <!-- ══════════ STACK CARDS FAÇON UNLOCKT (ARME / SONNE / RÉFLEXE / GRIMPE) ══════════ -->
+    <section class="stack-section" id="etapes">
+      <div class="container">
+        <div class="stack-list">
+          <!-- Carte 1 : ARME -->
+          <article class="stack-card">
+            <div class="stack-copy">
+              <div class="stack-word">ARME</div>
+              <p>Règle ton réveil sur le cadran Horizon en quelques secondes avant de dormir.</p>
+              <p class="stack-sub">Choisis les jours, ta musique personnelle ou notre sonnerie dual-tone, puis sélectionne ta mission.</p>
+            </div>
+            <div class="stack-visual">
+              <div class="phone-shell">
+                <div class="phone-notch"></div>
+                <div class="phone-brand">Wake Up · Nuit d'Aube</div>
+                <div style="margin:auto 0; text-align:center;">
+                  <div style="display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(16,185,129,0.16);color:#10B981;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;">DANS 7 H 42</div>
+                  <div class="mono" style="font-size:3.2rem;font-weight:800;margin:0.65rem 0;">06:30</div>
+                  <div style="font-size:0.84rem;color:#B3C0D6;">Lun · Mar · Mer · Jeu · Ven</div>
+                </div>
+                <div style="background:#FF5A1F;color:#fff;text-align:center;padding:0.8rem;border-radius:12px;font-weight:700;font-size:0.9rem;">
+                  Armer · Réflexe Éclair
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carte 2 : SONNE -->
+          <article class="stack-card">
+            <div class="stack-copy">
+              <div class="stack-word stack-word--cobalt">SONNE</div>
+              <p>Moteur natif Android AlarmManager : impossible de le contourner en fermant l'app.</p>
+              <p class="stack-sub">Fonctionne écran verrouillé, application tuée ou après redémarrage du téléphone. Zéro faille.</p>
+            </div>
+            <div class="stack-visual">
+              <div class="phone-shell">
+                <div class="phone-notch"></div>
+                <div class="phone-brand">Service Premier Plan</div>
+                <div style="background:#182235;border:1px solid #24324B;border-radius:16px;padding:1.1rem;margin:auto 0;display:grid;gap:0.75rem;">
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">Stream Audio</span><strong class="mono" style="color:#10B981;">ALARM MAX</strong></div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">WakeLock</span><strong class="mono" style="color:#60A5FA;">ACTIF</strong></div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">Bouton Retour</span><strong class="mono" style="color:#FF5A1F;">VERROUILLÉ</strong></div>
+                </div>
+                <div style="background:#182235;color:#F5F2EA;text-align:center;padding:0.8rem;border-radius:12px;font-weight:700;font-size:0.88rem;border:1px solid #35496C;">
+                  Seule la victoire coupe le son
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carte 3 : RÉFLEXE (JOUABLE EN DIRECT) -->
+          <article class="stack-card" id="demo-reflex">
+            <div class="stack-copy">
+              <div class="stack-word stack-word--ember">RÉFLEXE</div>
+              <p>Un bouton apparaît très vite et disparaît en une fraction de seconde.</p>
+              <p class="stack-sub">Teste-le directement dans l'écran ci-contre : si tu rates tes vies, l'alarme continue de sonner sans s'arrêter.</p>
+            </div>
+            <div class="stack-visual">
+              <div class="phone-shell">
+                <div class="phone-notch"></div>
+                <div class="demo-hud">
+                  <span>CIBLES <strong id="demo-hits">0</strong>/5</span>
+                  <div class="demo-lives" id="demo-lives" aria-label="Vies restantes">
+                    <span class="life-pip"></span>
+                    <span class="life-pip"></span>
+                    <span class="life-pip"></span>
+                  </div>
+                  <span id="demo-ms">680 ms</span>
+                </div>
+                <div class="demo-track">
+                  <div class="demo-track-fill" id="demo-bar"></div>
+                </div>
+                <div class="demo-arena" id="demo-arena">
+                  <div class="demo-msg" id="demo-overlay">
+                    <p id="demo-overlay-text">Appuie sur la cible éclair avant qu'elle disparaisse.</p>
+                    <button class="btn-pill btn-pill--ember" id="demo-start" type="button" style="min-height:42px;padding:0.55rem 1.25rem;font-size:0.86rem;">
+                      Lancer la démo
+                    </button>
+                  </div>
+                </div>
+                <div class="demo-status" id="demo-status-line">Démo interactive · 680 ms / cible</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carte 4 : GRIMPE -->
+          <article class="stack-card">
+            <div class="stack-copy">
+              <div class="stack-word">GRIMPE</div>
+              <p>Chaque réveil réussi protège ta chaîne et augmente ton score de flammes.</p>
+              <p class="stack-sub">Passe de Braise à Légende, utilise tes gels en cas d'imprévu et domine le classement en ligne.</p>
+            </div>
+            <div class="stack-visual">
+              <div class="phone-shell">
+                <div class="phone-notch"></div>
+                <div class="phone-brand">Classement des flammes</div>
+                <div style="display:grid;gap:0.6rem;margin:auto 0;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;background:#182235;padding:0.75rem 0.9rem;border-radius:12px;border:1px solid #F59E0B;">
+                    <span class="mono" style="color:#F59E0B;font-weight:700;">#1 Miora</span>
+                    <span class="mono" style="font-weight:700;">420 pts</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;background:rgba(59,130,246,0.18);padding:0.75rem 0.9rem;border-radius:12px;border:1px solid #3B82F6;">
+                    <span class="mono" style="color:#60A5FA;font-weight:700;">#2 Toi</span>
+                    <span class="mono" style="font-weight:700;">310 pts</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;background:#182235;padding:0.75rem 0.9rem;border-radius:12px;">
+                    <span class="mono" style="color:#B3C0D6;">#3 Hery</span>
+                    <span class="mono">260 pts</span>
+                  </div>
+                </div>
+                <div style="background:#00B92B;color:#0d0d0d;text-align:center;padding:0.75rem;border-radius:12px;font-weight:800;font-size:0.86rem;">
+                  Chaîne : 12 jours d'affilée
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ══════════════════════ FAQ ══════════════════════ -->
-  <section class="section section-alt" id="faq">
-    <div class="container container--narrow">
-      <div class="section-head section-head--left reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Questions fréquentes,<br />réponses franches.</h2>
+    <!-- ══════════ FIABILITÉ GARANTIE ══════════ -->
+    <section class="trust-band">
+      <div class="container">
+        <div class="trust-pill-box">
+          <h2>Fiabilité garantie</h2>
+          <p>
+            Zéro publicité, zéro revente de données, fonctionnement 100 % hors ligne pour l'alarme et les défis.
+            Le classement en ligne est vérifié côté serveur contre la triche.
+          </p>
+        </div>
       </div>
+    </section>
 
-      <div class="faq-list">
-        <details class="faq-item reveal">
-          <summary>C'est vraiment gratuit ?</summary>
-          <p>Oui : <strong>1 mois d'essai complet</strong> à la création du compte, sans carte ni engagement. Ensuite le Premium coûte 5 000 Ar/mois via MVola pour continuer à utiliser l'app.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Est-ce que l'alarme sonne si l'app est fermée ?</summary>
-          <p>Oui. Wake Up utilise le moteur d'alarme natif d'Android (le même que ton alarme système) : elle sonne même app fermée, écran verrouillé, ou après un redémarrage du téléphone.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Je peux tricher en désinstallant l'app ?</summary>
-          <p>Tu perds ton streak et ton compte reste marqué « mission ratée ». La triche, c'est surtout se mentir à soi-même — Flamy ne juge pas, il note.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Comment payer le Premium ?</summary>
-          <p>Depuis l'app : appuie sur « Payer », le code MVola se compose tout seul dans ton appli téléphone. Envoie ensuite la référence de transaction reçue par SMS — l'activation est faite par l'équipe.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Ça marche sur iPhone ?</summary>
-          <p>Non — Wake Up est <strong>Android uniquement</strong> pour l'instant. L'alarme native fiable même app fermée est le cœur du produit, et elle exige un développement spécifique sur iOS. Rien n'est prévu pour l'instant.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Et sur Play Store ?</summary>
-          <p>Une version gratuite fera son arrivée sur le Play Store. La version complète Premium reste sur ce site officiel, avec paiement MVola direct.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary>Mes données sont-elles en sécurité ?</summary>
-          <p>Nous collectons le strict minimum : ton email, ton pseudo et tes paiements. Rien n'est revendu, jamais. Détails complets sur la <a href="confidentialite.html">politique de confidentialité</a>.</p>
-        </details>
+    <!-- ══════════ BENTO 2 COLONNES : CADRAN + TARIF MVOLA ══════════ -->
+    <section class="container" id="tarif">
+      <div class="bento-two">
+        <div class="bento-card">
+          <div>
+            <h2>Nuit d'Aube &amp; Matin Clair</h2>
+            <p>
+              Deux thèmes pensés pour tes yeux : obsidienne douce à 6 h du matin et porcelaine chaude en journée,
+              avec chiffres tabulaires et cibles tactiles larges.
+            </p>
+          </div>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <span class="mono" style="padding:0.5rem 0.9rem;border-radius:999px;background:#070B12;color:#F5F2EA;font-size:0.8rem;">Nuit d'Aube · #070B12</span>
+            <span class="mono" style="padding:0.5rem 0.9rem;border-radius:999px;background:#F3EFE6;color:#111622;border:1px solid #DCD3C1;font-size:0.8rem;">Matin Clair · #F3EFE6</span>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div>
+            <h2>Tarif MVola clair</h2>
+            <p>
+              Profite de 1 mois d'essai gratuit complet dès ton inscription, puis 5 000 Ar par mois sans engagement.
+            </p>
+          </div>
+          <div class="receipt-mini">
+            <div class="receipt-mini-row"><span>Essai de départ</span><span>1 mois offert</span></div>
+            <div class="receipt-mini-row"><span>6 défis + gels + classement</span><span>inclus</span></div>
+            <div class="receipt-mini-total">
+              <span>TOTAL</span>
+              <span>5 000 Ar / mois</span>
+            </div>
+          </div>
+          <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+            Démarrer mon essai gratuit
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ══════════════════════ CTA FINAL ══════════════════════ -->
-  <section class="section cta-final">
-    <div class="container center reveal">
-      <h2>Demain matin, 6 h 30.<br /><span class="grad-text">Flamy t'attend.</span></h2>
-      <p class="cta-sub">Ton premier streak commence par un téléchargement.</p>
-      <a class="btn btn-primary btn-lg btn-glow js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">Télécharger Wake Up — essai 1 mois</a>
-    </div>
-    <div class="horizon horizon--mini" aria-hidden="true"><div class="horizon-sun"></div></div>
-  </section>
+    <!-- ══════════ GUIDE DES DÉFIS (CAROUSEL STYLE UNLOCKT) ══════════ -->
+    <section class="guide-section" id="defis">
+      <div class="container">
+        <div class="guide-head">
+          <h2>Guide des défis Wake Up</h2>
+          <div class="guide-controls">
+            <button class="guide-btn" id="guide-prev" type="button" aria-label="Défi précédent">←</button>
+            <button class="guide-btn" id="guide-next" type="button" aria-label="Défi suivant">→</button>
+          </div>
+        </div>
 
+        <div class="guide-track" id="guide-track">
+          <article class="guide-card" style="border-color: var(--ember);">
+            <div>
+              <span class="guide-tag guide-tag--new">01 · NOUVEAU</span>
+              <h3>Réflexe Éclair</h3>
+              <p>Attrape 6 à 12 cibles éphémères (450–900 ms) avant qu'elles disparaissent.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--ember);">Vitesse &amp; précision</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">02 · LOGIQUE</span>
+              <h3>Calcul mental</h3>
+              <p>Résous une série d'additions, soustractions ou multiplications pour réveiller le cortex.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">3 niveaux</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">03 · CADENCE</span>
+              <h3>Taps rapides</h3>
+              <p>Frappe l'écran à pleine vitesse jusqu'à remplir l'anneau d'énergie.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">30 à 90 appuis</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">04 · MOUVEMENT</span>
+              <h3>Secouer</h3>
+              <p>Secoue vigoureusement le téléphone devant l'accéléromètre jusqu'à l'objectif.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">Capteur natif</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">05 · ACTION</span>
+              <h3>Marche active</h3>
+              <p>Sors du lit et marche réellement : le capteur détecte tes pas sans permission complexe.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">35 à 100 pas</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">06 · MÉMOIRE</span>
+              <h3>Séquence couleur</h3>
+              <p>Retiens l'ordre lumineux et rejoue la combinaison exacte sous la pression du réveil.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">3 à 6 étapes</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">07 · ALÉATOIRE</span>
+              <h3>Mode Surprise</h3>
+              <p>Tire un défi au hasard chaque matin pour éviter toute routine.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--cobalt);">6 épreuves</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ FAQ ══════════ -->
+    <section class="faq-section" id="faq">
+      <div class="container--narrow">
+        <div class="faq-head">
+          <h2>Tout ce qu'il faut savoir</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Comment installer l'APK sur Android ?</summary>
+            <p>Appuie sur « Télécharger l'APK », ouvre le fichier wake-up.apk téléchargé et autorise l'installation depuis ton navigateur. Crée ensuite ton pseudo pour lancer ton mois d'essai gratuit.</p>
+          </details>
+          <details class="faq-item">
+            <summary>L'alarme sonne-t-elle vraiment si je tue l'application ?</summary>
+            <p>Oui. Wake Up planifie une vraie alarme système Android (AlarmManager.setAlarmClock) reliée à un service audio dédié qui sonne même écran éteint ou après redémarrage.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment fonctionne le nouveau mini-jeu Réflexe Éclair ?</summary>
+            <p>Un bouton cible s'affiche très brièvement (450 à 900 ms) à un endroit aléatoire. Tu dois appuyer dessus avant qu'il disparaisse. Si tu perds tes vies, la tentative redémarre et l'alarme continue de sonner jusqu'à ta réussite.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment payer avec MVola et protéger mes données ?</summary>
+            <p>Dans l'app, le bouton « Payer » pré-compose le code MVola automatiquement. Envoie simplement ta référence SMS pour activer le mois. Aucun code secret n'est jamais demandé. Consulte la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ CALLOUT FINAL ══════════ -->
+    <section class="callout">
+      <div class="container">
+        <h2>PRÊT À TE RÉVEILLER DU PREMIER COUP ?</h2>
+        <div style="display:flex;justify-content:center;">
+          <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+            Télécharger Wake Up maintenant
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ══════════════════════ FOOTER ══════════════════════ -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-word" aria-hidden="true">WAKE&nbsp;UP</div>
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <a class="brand" href="#top">
-            <svg class="brand-flamy" viewBox="0 0 120 120" aria-hidden="true">
-              <use href="#flamy-mark" />
-            </svg>
-            <span>Wake&nbsp;Up</span>
-          </a>
-          <p>Le réveil intelligent à missions.<br />Réveille-toi. Garde ta flamme.</p>
-        </div>
+      <div class="footer-grid">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="#2563EB"/>
+          </svg>
+          <span>wakeuperly.com</span>
+        </a>
         <nav class="footer-links" aria-label="Liens pied de page">
-          <a href="#comment">Comment ça marche</a>
-          <a href="#missions">Missions</a>
-          <a href="#premium">Premium</a>
-          <a href="#installer">Installer</a>
+          <a href="#etapes">Comment ça marche</a>
+          <a href="#defis">Défis</a>
+          <a href="#tarif">Tarif MVola</a>
+          <a href="#faq">FAQ</a>
           <a href="confidentialite.html">Confidentialité</a>
         </nav>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Wake Up · v0.2.3</span>
-        <span class="mg-line">
-          <svg class="ic" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
-          Conçu et développé à Madagascar
-        </span>
+        <span>© <span id="year">2026</span> Wake Up · v0.3.0</span>
+        <span>Conçu et développé à Madagascar</span>
       </div>
     </div>
   </footer>
 
-  <!-- Symbole Flamy réutilisable (pied de page) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="fg-mark" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#DBEAFE"/>
-        <stop offset="45%" stop-color="#60A5FA"/>
-        <stop offset="100%" stop-color="#2563EB"/>
-      </linearGradient>
-    </defs>
-    <g id="flamy-mark">
-      <path d="M60 6 C 66 22 78 28 84 40 C 90 52 94 60 94 72 C 94 92 79 104 60 104 C 41 104 26 92 26 72 C 26 60 30 52 36 40 C 42 28 54 22 60 6 Z" fill="url(#fg-mark)"/>
-      <path d="M60 32 C 66 44 78 50 78 64 C 78 78 70 88 60 88 C 50 88 42 78 42 64 C 42 50 54 44 60 32 Z" fill="#EFF6FF" fill-opacity="0.4"/>
-    </g>
-  </svg>
-
-  <!-- Three.js (rendu 3D de Flamy) puis scripts du site -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="js/flamy3d.js" defer></script>
   <script src="js/main.js" defer></script>

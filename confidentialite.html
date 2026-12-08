@@ -9,100 +9,98 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <style>
-    .policy { max-width: 46rem; margin: 0 auto; }
-    .policy h1 { font-family: var(--font-title); font-size: 2rem; margin-bottom: 0.5rem; }
-    .policy .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 2.5rem; }
-    .policy h2 { font-size: 1.2rem; margin: 2.4rem 0 0.7rem; }
-    .policy p, .policy li { color: var(--text-2); font-size: 0.96rem; }
-    .policy ul { padding-left: 1.2rem; list-style: disc; display: grid; gap: 0.4rem; margin: 0.6rem 0; }
-    .policy a { color: var(--blue-3); text-decoration: underline; }
-    .policy strong { color: var(--text); }
+    .policy { max-width: 46rem; margin: 3rem auto 5rem; }
+    .policy h1 { font-family: var(--font-display); font-size: 2.6rem; font-weight: 900; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .policy .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 2.5rem; }
+    .policy h2 { font-size: 1.25rem; margin: 2.2rem 0 0.7rem; }
+    .policy p, .policy li { color: var(--ink-2); font-size: 0.96rem; line-height: 1.65; }
+    .policy ul { padding-left: 1.2rem; list-style: disc; display: grid; gap: 0.45rem; margin: 0.6rem 0; }
+    .policy a { color: var(--cobalt); text-decoration: underline; }
+    .policy strong { color: var(--ink); }
     .back-home {
       display: inline-flex; align-items: center; gap: 0.45rem;
-      color: var(--text-2); font-weight: 600; font-size: 0.9rem; margin-bottom: 2rem;
+      color: var(--ink-2); font-weight: 600; font-size: 0.92rem; margin-bottom: 2rem;
     }
-    .back-home:hover { color: var(--text); }
+    .back-home:hover { color: var(--ink); }
   </style>
 </head>
 <body>
-  <main class="section">
-    <div class="container policy">
-      <a class="back-home" href="index.html">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Retour au site
-      </a>
+  <main class="container policy">
+    <a class="back-home" href="index.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Retour au site
+    </a>
 
-      <h1>Politique de confidentialité</h1>
-      <p class="meta">Dernière mise à jour : août 2026 · Wake Up v0.1.0</p>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">Dernière mise à jour : décembre 2026 · Wake Up v0.3.0</p>
 
-      <h2>En bref</h2>
-      <p>
-        Nous collectons le <strong>strict minimum</strong> : ton email, ton pseudo
-        et tes références de paiement. Aucune donnée n'est revendue, louée ou
-        partagée à des annonceurs. L'application ne contient aucune publicité
-        ni aucun traceur tiers.
-      </p>
+    <h2>En bref</h2>
+    <p>
+      Nous collectons le <strong>strict minimum</strong> : ton email, ton pseudo
+      et tes références de paiement. Aucune donnée n'est revendue, louée ou
+      partagée à des annonceurs. L'application ne contient aucune publicité
+      ni aucun traceur tiers.
+    </p>
 
-      <h2>1. Données collectées par l'application</h2>
-      <ul>
-        <li><strong>Email et mot de passe</strong> — utilisés uniquement pour ton compte (authentification gérée par Google Firebase Authentication). Le mot de passe est stocké chiffré par Firebase ; nous n'y avons jamais accès.</li>
-        <li><strong>Pseudo</strong> — le nom visible au classement. Il peut être différent de ton identité réelle.</li>
-        <li><strong>Statistiques d'utilisation</strong> — streak, missions réussies, flammes. Stockées localement sur ton téléphone, et agrégées sans information personnelle.</li>
-        <li><strong>Référence de transaction MVola</strong> — envoyée uniquement quand tu paies le Premium, pour valider ton paiement. Nous ne stockons jamais ton code secret, ton solde ni tes informations bancaires.</li>
-      </ul>
+    <h2>1. Données collectées par l'application</h2>
+    <ul>
+      <li><strong>Email et mot de passe</strong> — utilisés uniquement pour ton compte (authentification gérée par Google Firebase Authentication). Le mot de passe est stocké chiffré par Firebase ; nous n'y avons jamais accès.</li>
+      <li><strong>Pseudo</strong> — le nom visible au classement. Il peut être différent de ton identité réelle.</li>
+      <li><strong>Statistiques d'utilisation</strong> — streak, missions réussies, flammes. Stockées localement sur ton téléphone, et agrégées sans information personnelle.</li>
+      <li><strong>Référence de transaction MVola</strong> — envoyée uniquement quand tu paies le Premium, pour valider ton paiement. Nous ne stockons jamais ton code secret, ton solde ni tes informations bancaires.</li>
+    </ul>
 
-      <h2>2. Données stockées sur ton téléphone</h2>
-      <p>
-        L'heure de ton alarme, tes préférences (thème, difficulté) et ton streak
-        restent dans la mémoire locale du téléphone. Tu peux tout effacer en
-        te déconnectant ou en désinstallant l'application.
-      </p>
+    <h2>2. Données stockées sur ton téléphone</h2>
+    <p>
+      L'heure de ton alarme, tes préférences (thème, difficulté) et ton streak
+      restent dans la mémoire locale du téléphone. Tu peux tout effacer en
+      te déconnectant ou en désinstallant l'application.
+    </p>
 
-      <h2>3. Où sont hébergées les données</h2>
-      <ul>
-        <li>Comptes : <strong>Google Firebase Authentication</strong> (UE/États-Unis)</li>
-        <li>Abonnements et paiements : <strong>Google Cloud Firestore</strong>, via notre backend sécurisé</li>
-        <li>Site web : hébergement statique (GitHub Pages). Le site charge des polices Google Fonts, qui ne reçoit aucune donnée personnelle.</li>
-      </ul>
+    <h2>3. Où sont hébergées les données</h2>
+    <ul>
+      <li>Comptes : <strong>Google Firebase Authentication</strong> (UE/États-Unis)</li>
+      <li>Abonnements et paiements : <strong>Google Cloud Firestore</strong>, via notre backend sécurisé</li>
+      <li>Site web : hébergement statique (GitHub Pages). Le site charge des polices Google Fonts, qui ne reçoit aucune donnée personnelle.</li>
+    </ul>
 
-      <h2>4. Sécurité</h2>
-      <p>
-        Les communications entre l'application et nos serveurs sont chiffrées
-        (HTTPS) et authentifiées par ton token de session Firebase. Seule
-        l'équipe Wake Up peut accéder aux données de paiement, uniquement pour
-        valider les abonnements.
-      </p>
+    <h2>4. Sécurité</h2>
+    <p>
+      Les communications entre l'application et nos serveurs sont chiffrées
+      (HTTPS) et authentifiées par ton token de session Firebase. Seule
+      l'équipe Wake Up peut accéder aux données de paiement, uniquement pour
+      valider les abonnements.
+    </p>
 
-      <h2>5. Tes droits</h2>
-      <p>
-        Tu peux demander à tout moment la suppression de ton compte et de
-        toutes tes données en écrivant à
-        <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>.
-        La suppression est effective sous 7 jours. Tu peux aussi simplement
-        désinstaller l'application : les données locales disparaissent avec elle.
-      </p>
+    <h2>5. Tes droits</h2>
+    <p>
+      Tu peux demander à tout moment la suppression de ton compte et de
+      toutes tes données en écrivant à
+      <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>.
+      La suppression est effective sous 7 jours. Tu peux aussi simplement
+      désinstaller l'application : les données locales disparaissent avec elle.
+    </p>
 
-      <h2>6. Enfants</h2>
-      <p>
-        Wake Up n'est pas destinée aux enfants de moins de 13 ans. Aucune donnée
-        n'est collectée sciemment auprès d'eux.
-      </p>
+    <h2>6. Enfants</h2>
+    <p>
+      Wake Up n'est pas destinée aux enfants de moins de 13 ans. Aucune donnée
+      n'est collectée sciemment auprès d'eux.
+    </p>
 
-      <h2>7. Modifications</h2>
-      <p>
-        Cette politique peut évoluer avec l'application. Toute modification
-        substantielle sera signalée dans l'application et sur cette page.
-      </p>
+    <h2>7. Modifications</h2>
+    <p>
+      Cette politique peut évoluer avec l'application. Toute modification
+      substantielle sera signalée dans l'application et sur cette page.
+    </p>
 
-      <h2>Contact</h2>
-      <p>
-        Une question sur tes données ? Écris-nous :
-        <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>
-      </p>
-    </div>
+    <h2>Contact</h2>
+    <p>
+      Une question sur tes données ? Écris-nous :
+      <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>
+    </p>
   </main>
 
   <footer class="footer">

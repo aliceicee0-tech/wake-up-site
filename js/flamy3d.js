@@ -214,9 +214,9 @@
   var emberPos = new Float32Array(EMBERS * 3);
   var emberVel = new Float32Array(EMBERS);
   var emberCol = new Float32Array(EMBERS * 3);
-  var cBlue = [0.376, 0.647, 0.980]; // #60A5FA
+  var cBlue = [0.231, 0.510, 0.965]; // #3B82F6
   var cIce = [0.749, 0.859, 0.996]; // #BFDBFE
-  var cAmber = [0.984, 0.698, 0.141]; // #FBBF24
+  var cEmber = [1.0, 0.353, 0.122]; // #FF5A1F
   for (var i = 0; i < EMBERS; i++) {
     var ang = Math.random() * Math.PI * 2;
     var rad = 0.7 + Math.random() * 1.7;
@@ -224,7 +224,7 @@
     emberPos[i * 3 + 1] = Math.random() * 3.8;
     emberPos[i * 3 + 2] = Math.sin(ang) * rad;
     emberVel[i] = 0.25 + Math.random() * 0.55;
-    var cPick = Math.random() < 0.14 ? cAmber : (Math.random() < 0.5 ? cBlue : cIce);
+    var cPick = Math.random() < 0.24 ? cEmber : (Math.random() < 0.5 ? cBlue : cIce);
     emberCol[i * 3] = cPick[0];
     emberCol[i * 3 + 1] = cPick[1];
     emberCol[i * 3 + 2] = cPick[2];
@@ -310,7 +310,7 @@
   }
   resize();
   if (window.ResizeObserver) new ResizeObserver(resize).observe(canvas.parentElement);
-  else window.addEventListener("resize", resize);
+  window.addEventListener("resize", resize);
 
   var running = true;
   if (window.IntersectionObserver) {
