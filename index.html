@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>wakeuperly.com — Wake Up · Le réveil à défis qui refuse le snooze</title>
-  <meta name="description" content="Wake Up (wakeuperly.com) : le réveil Android à missions. L'alarme ne s'arrête qu'après un défi réussi (Réflexe Éclair, calcul, marche, mémoire). Essai 1 mois offert, puis 5 000 Ar/mois via MVola." />
-  <meta name="theme-color" content="#FFFFFF" />
+  <title>Early — Le réveil à missions avec scan d'objet Google ML Kit</title>
+  <meta name="description" content="Early (wakeuperly.com) : le réveil Android chaleureux avec ton compagnon Piou. Scanne un objet de la maison avec Google ML Kit (100 % gratuit & hors ligne) pour couper l'alarme. Essai 1 mois offert, puis 5 000 Ar/mois via MVola." />
+  <meta name="theme-color" content="#F4F1EA" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wakeuperly.com/" />
-  <meta property="og:title" content="Wake Up — Coupe l'alarme en gagnant ta mission" />
-  <meta property="og:description" content="6 mini-jeux de réveil dont Réflexe Éclair. Alarme native Android, chaîne quotidienne, classement des flammes, paiement MVola." />
+  <meta property="og:title" content="Early — Scanne un objet du quotidien pour couper ton réveil" />
+  <meta property="og:description" content="Reconnaissance d'objets gratuite et hors ligne via Google ML Kit, compagnon Piou à chouchouter, bilan 7 jours et 7 missions matinales." />
   <meta property="og:image" content="https://wakeuperly.com/assets/icon.png" />
   <meta property="og:locale" content="fr_FR" />
 
@@ -20,7 +20,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 
@@ -28,42 +28,34 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Wake Up",
+    "name": "Early",
     "operatingSystem": "Android",
     "applicationCategory": "LifestyleApplication",
-    "description": "Réveil Android à missions : l'alarme ne s'éteint qu'après un défi réussi.",
-    "offers": { "@type": "Offer", "price": "5000", "priceCurrency": "MGA", "description": "Premium 5 000 Ar/mois via MVola — essai 1 mois offert" }
+    "description": "Réveil Android à missions avec scan d'objets hors ligne via Google ML Kit et compagnon matinal Piou.",
+    "offers": { "@type": "Offer", "price": "5000", "priceCurrency": "MGA", "description": "Early Premium 5 000 Ar/mois via MVola — essai 1 mois offert" }
   }
   </script>
 </head>
 <body>
-  <!-- ══════════ NAVIGATION FLOTTANTE (STYLE UNLOCKT) ══════════ -->
+  <!-- ══════════ NAVIGATION FLOTTANTE EARLY ══════════ -->
   <header class="nav-wrap" id="nav">
     <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="wakeuperly.com — accueil">
-        <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
-          <defs>
-            <linearGradient id="brand-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#DBEAFE"/>
-              <stop offset="50%" stop-color="#3B82F6"/>
-              <stop offset="100%" stop-color="#1D4ED8"/>
-            </linearGradient>
-          </defs>
-          <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="url(#brand-grad)"/>
-        </svg>
-        <span>wakeuperly.com</span>
+      <a class="brand" href="#top" aria-label="Early — accueil">
+        <img class="brand-icon" src="assets/icon.png" alt="Logo soleil Early" />
+        <span>Early</span>
       </a>
 
       <nav class="nav-pill" aria-label="Menu principal">
         <div class="nav-links">
-          <a href="#etapes">Comment ça marche</a>
+          <a href="#apercu">Aperçu</a>
+          <a href="#scan">Scan ML Kit</a>
           <a href="#defis">Défis</a>
           <a href="#tarif">MVola</a>
           <a href="#faq">FAQ</a>
         </div>
         <div class="nav-version-pill" aria-label="Plateforme et version">
           <span class="is-active">APK</span>
-          <span>v0.3.0</span>
+          <span>v0.4.0</span>
         </div>
         <a class="nav-cta js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
           Télécharger
@@ -76,177 +68,409 @@
     </div>
 
     <div class="mobile-menu" id="mobile-menu" hidden>
-      <a href="#etapes">Comment ça marche</a>
+      <a href="#apercu">Aperçu</a>
+      <a href="#scan">Scan ML Kit</a>
       <a href="#defis">Défis</a>
       <a href="#tarif">MVola</a>
       <a href="#faq">FAQ</a>
-      <a class="js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk" style="color: var(--green);">Télécharger l'APK</a>
+      <a class="js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk" style="color: var(--coral);">Télécharger l'APK v0.4.0</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- ══════════ HERO À CARTES ORBITALES ══════════ -->
+    <!-- ══════════ HERO CRÈME AVOINE ══════════ -->
     <section class="hero">
       <div class="hero-orbit">
-        <!-- 6 cartes flottantes autour du titre central -->
-        <div class="orbit-card orbit-card--blurred pos-tl" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label">Alarme armée</div>
+        <div class="orbit-card orbit-card--ink pos-tl" aria-hidden="true">
+          <div class="orbit-mini-label">Prochain réveil</div>
           <div class="orbit-mini-val mono">06:30</div>
-          <div class="orbit-mini-sub">Dans 7 h 42</div>
+          <div class="orbit-mini-sub">Objet surprise · Lun–Ven</div>
         </div>
 
-        <div class="orbit-card orbit-card--ember pos-ml" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label">Nouveau défi</div>
-          <div class="orbit-mini-val">RÉFLEXE</div>
-          <div class="orbit-mini-sub mono">450 – 900 ms</div>
+        <div class="orbit-card orbit-card--well pos-ml" aria-hidden="true">
+          <div class="orbit-mini-label" style="color: var(--sage);">Google ML Kit</div>
+          <div class="orbit-mini-val" style="font-size: 1.45rem;">100 % LOCAL</div>
+          <div class="orbit-mini-sub">Gratuit · Sans IA payante</div>
         </div>
 
         <div class="orbit-card pos-bl" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label" style="color: var(--cobalt);">Classement</div>
-          <div class="orbit-mini-val mono" style="color: var(--ink);">#1</div>
-          <div class="orbit-mini-sub" style="color: var(--ink-2);">Miora · 420 flammes</div>
+          <div class="orbit-mini-label">Compagnon</div>
+          <div class="orbit-mini-val" style="font-size: 1.55rem;">Piou · Niv. 4</div>
+          <div class="orbit-mini-sub">+10 graines par matin</div>
         </div>
 
-        <div class="orbit-card orbit-card--cobalt pos-tr" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label">Chaîne active</div>
-          <div class="orbit-mini-val mono">14j</div>
-          <div class="orbit-mini-sub">Flamme Brasier</div>
+        <div class="orbit-card pos-tr" aria-hidden="true">
+          <div class="orbit-mini-label">Bilan 7 jours</div>
+          <div class="orbit-mini-val mono">06:34</div>
+          <div class="orbit-mini-sub">Moyenne · 12j de série</div>
         </div>
 
-        <div class="orbit-card orbit-card--green pos-mr" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label">Sonnerie coupée</div>
-          <div class="orbit-mini-val mono">248 ms</div>
-          <div class="orbit-mini-sub">Combo ×6 réussi</div>
+        <div class="orbit-card orbit-card--ink pos-mr" aria-hidden="true">
+          <div class="orbit-mini-label">Objet scanné</div>
+          <div class="orbit-mini-val" style="font-size: 1.4rem; color: var(--gold);">CUILLÈRE ✓</div>
+          <div class="orbit-mini-sub">Alarme coupée · hors ligne</div>
         </div>
 
-        <div class="orbit-card pos-br" aria-hidden="true">
-          <span class="orbit-close">×</span>
-          <div class="orbit-mini-label">Tarif MVola</div>
-          <div class="orbit-mini-val mono" style="font-size: 1.6rem;">5 000 Ar</div>
-          <div class="orbit-mini-sub" style="color: var(--ink-2);">1 mois offert</div>
+        <div class="orbit-card orbit-card--well pos-br" aria-hidden="true">
+          <div class="orbit-mini-label">MVola Premium</div>
+          <div class="orbit-mini-val mono" style="font-size: 1.45rem;">5 000 Ar</div>
+          <div class="orbit-mini-sub">1 mois gratuit offert</div>
         </div>
 
         <div class="hero-center">
-          <div class="hero-kicker-logo">
-            <svg width="20" height="20" viewBox="0 0 120 120" aria-hidden="true">
-              <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="#2563EB"/>
-            </svg>
-            <span>wakeuperly.com</span>
+          <div class="hero-badge">
+            <span class="hero-badge-dot">NOUVEAU · ML KIT</span>
+            <span>Early v0.4.0 · Réveil par scan d'objet</span>
           </div>
 
           <h1 class="hero-title">
-            COUPE L'ALARME<br />
-            EN GAGNANT<br />
-            TA MISSION
+            SCANNE UN OBJET.<br />
+            RÉVEILLE PIOU.<br />
+            COUPE L'ALARME.
           </h1>
 
+          <p class="hero-sub">
+            Pour éteindre Early, lève-toi et filme une cuillère, une tasse ou tes lunettes.
+            La reconnaissance tourne directement sur ton téléphone grâce à <strong>Google ML Kit</strong> : zéro cloud, zéro coût IA, zéro report.
+          </p>
+
           <div class="hero-buttons">
-            <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+            <a class="btn-pill btn-pill--dark js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Télécharger l'APK · gratuit
+              Télécharger Early APK (v0.4.0)
             </a>
-            <a class="btn-pill btn-pill--green" href="#demo-reflex" style="background:#51FFA0;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4.5 13.5H12L11 22l8.5-11.5H12L13 2z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
-              Tester Réflexe Éclair
+            <a class="btn-pill btn-pill--light" href="#apercu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M10 18.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Voir l'aperçu Play Store
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ══════════ STATEMENT + FLAMY 3D CENTRAL ══════════ -->
-    <section class="statement-section">
+    <!-- ══════════ FICHE PLAY STORE & GALERIE DES 6 ÉCRANS ══════════ -->
+    <section class="store-section" id="apercu" aria-labelledby="store-app-title">
       <div class="container">
-        <div class="statement-lock">
-          <div class="statement-word statement-word--left">ARME, SONNE, JOUE</div>
-          <div class="flamy-stage">
-            <canvas id="flamy3d" aria-label="Flamy 3D — clique sur la mascotte"></canvas>
-            <div class="flamy-fallback" id="flamy-fallback" hidden>
-              <svg viewBox="0 0 120 137" aria-hidden="true">
-                <defs>
-                  <linearGradient id="fb-grad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#DBEAFE"/>
-                    <stop offset="50%" stop-color="#3B82F6"/>
-                    <stop offset="100%" stop-color="#1D4ED8"/>
-                  </linearGradient>
-                </defs>
-                <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="url(#fb-grad)"/>
-                <circle cx="46" cy="64" r="5" fill="#070B12"/>
-                <circle cx="74" cy="64" r="5" fill="#070B12"/>
-              </svg>
+        <div class="store-sheet">
+          <!-- En-tête fiche application style Play Store -->
+          <div class="store-header">
+            <div class="store-identity">
+              <img class="store-app-icon" src="assets/icon.png" alt="Icône Early" width="84" height="84" />
+              <div class="store-title-block">
+                <h2 class="store-app-title" id="store-app-title">Early — Réveil à missions</h2>
+                <p class="store-dev">Wake Up · wakeuperly.com</p>
+                <div class="store-badges">
+                  <span class="store-tag">Style de vie</span>
+                  <span class="store-tag">Hors ligne</span>
+                  <span class="store-tag">Sans publicité</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="store-actions">
+              <a class="btn-pill btn-pill--store js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Installer l'APK (v0.4.0)
+              </a>
+              <a class="btn-pill btn-pill--light store-demo-link" href="#demo-reflex">
+                Tester Réflexe Éclair
+              </a>
             </div>
           </div>
-          <div class="statement-word statement-word--right">ET GARDE TA FLAMME</div>
-        </div>
 
-        <p class="statement-lead">
-          Parce que le bouton snooze te fait toujours rendormir.
-          <strong>Wake Up est le réveil Android conçu pour te faire vraiment sortir du lit grâce à six défis implacables.</strong>
-        </p>
+          <!-- Bandeau d'informations techniques style Play Store -->
+          <dl class="store-metrics">
+            <div class="store-metric">
+              <dt>Scan Google ML Kit</dt>
+              <dd>100 % hors ligne</dd>
+            </div>
+            <div class="store-metric">
+              <dt>Version</dt>
+              <dd class="mono">v0.4.0 · 49,9 Mo</dd>
+            </div>
+            <div class="store-metric">
+              <dt>Compatibilité</dt>
+              <dd>Android 7.0+</dd>
+            </div>
+            <div class="store-metric">
+              <dt>Abonnement MVola</dt>
+              <dd>1 mois offert · 5 000 Ar</dd>
+            </div>
+          </dl>
+
+          <!-- Galerie horizontale Play Store des 6 captures réelles -->
+          <div class="store-gallery-head">
+            <div>
+              <h3>Aperçu de l'application</h3>
+              <p>Clique sur une capture pour l'agrandir en plein écran</p>
+            </div>
+            <div class="guide-controls">
+              <button class="guide-btn" id="store-prev" type="button" aria-label="Capture précédente">←</button>
+              <button class="guide-btn" id="store-next" type="button" aria-label="Capture suivante">→</button>
+            </div>
+          </div>
+
+          <div class="store-track" id="store-track" role="region" aria-label="Captures d'écran Early">
+            <button class="store-shot" type="button" data-screen-index="0" aria-label="Agrandir la capture 1 : Accueil">
+              <div class="store-shot-frame">
+                <img src="assets/screens/01-accueil.png" alt="Écran Accueil d'Early : réveil 06:30, mission objet surprise, Piou dort encore et série de 12 jours" width="780" height="1688" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>1 · Accueil &amp; Réveils</strong>
+                <span>Prochain réveil, série en cours et statut de Piou.</span>
+              </div>
+            </button>
+
+            <button class="store-shot" type="button" data-screen-index="1" aria-label="Agrandir la capture 2 : Nouveau réveil">
+              <div class="store-shot-frame">
+                <img src="assets/screens/02-nouveau-reveil.png" alt="Écran Nouveau réveil : sélecteur d'heure 06:30, répétition L M M J V et mission scanner un objet" width="780" height="1688" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>2 · Nouveau réveil</strong>
+                <span>Choisis ton heure, tes jours et ta mission anti-snooze.</span>
+              </div>
+            </button>
+
+            <button class="store-shot" type="button" data-screen-index="2" aria-label="Agrandir la capture 3 : Réveil en cours">
+              <div class="store-shot-frame">
+                <img src="assets/screens/03-reveil-en-cours.png" alt="Écran Réveil en cours : 06:30, Piou dort tant que tu dors, trouve et scanne une cuillère, report désactivé" width="780" height="1688" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>3 · Réveil en cours</strong>
+                <span>Scanne l'objet demandé pour couper la sonnerie.</span>
+              </div>
+            </button>
+
+            <button class="store-shot" type="button" data-screen-index="3" aria-label="Agrandir la capture 4 : Ton bilan">
+              <div class="store-shot-frame">
+                <img src="assets/screens/04-bilan.png" alt="Écran Ton bilan : série de 12 jours, +10 graines pour Piou, graphique 7 jours et lever moyen à 6:34" width="780" height="1688" loading="lazy" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>4 · Ton bilan</strong>
+                <span>Série, temps pour te lever sur 7 jours et lever moyen.</span>
+              </div>
+            </button>
+
+            <button class="store-shot" type="button" data-screen-index="4" aria-label="Agrandir la capture 5 : Compagnon Piou">
+              <div class="store-shot-frame">
+                <img src="assets/screens/05-compagnon.png" alt="Écran Compagnon Piou : 48 graines, Poussin niveau 4, jauges Énergie Humeur Faim et actions Nourrir Jouer Câliner" width="780" height="1688" loading="lazy" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>5 · Compagnon Piou</strong>
+                <span>Nourris, joue et câline ton compagnon avec tes graines.</span>
+              </div>
+            </button>
+
+            <button class="store-shot" type="button" data-screen-index="5" aria-label="Agrandir la capture 6 : Personnaliser">
+              <div class="store-shot-frame">
+                <img src="assets/screens/06-personnaliser.png" alt="Écran Personnaliser : nom du compagnon, choix Poussin Chat Panda Lapin et 6 couleurs d'accentuation" width="780" height="1688" loading="lazy" />
+                <span class="store-zoom-badge" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div class="store-shot-caption">
+                <strong>6 · Personnaliser</strong>
+                <span>4 compagnons au choix et 6 couleurs d'interface.</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Blocs Play Store : À propos + Sécurité des données -->
+          <div class="store-details-grid">
+            <div class="store-about">
+              <h3>À propos de cette application</h3>
+              <p>
+                Early remplace le snooze passif par une mission matinale concrète : pour éteindre l'alarme,
+                lève-toi et scanne un objet du quotidien (cuillère, tasse, livre, lunettes…) reconnu
+                instantanément sur ton appareil via <strong>Google ML Kit</strong>.
+              </p>
+              <ul class="store-feature-list">
+                <li>Alarme système Android verrouillée (<code>AlarmManager.setAlarmClock</code>), sonne même écran éteint.</li>
+                <li>Compagnon évolutif (Piou, Mochi, Bambou ou Noisette) récompensé à chaque matin réussi.</li>
+                <li>Bilan 7 jours clair : heure moyenne de lever, série et 0 report.</li>
+              </ul>
+              <div class="store-whatsnew">
+                <span class="store-tag">Nouveautés v0.4.0</span>
+                <span>Interface Chaleur Avoine · Scan Google ML Kit hors ligne · Compagnon Piou &amp; 6 thèmes</span>
+              </div>
+            </div>
+
+            <div class="store-safety">
+              <h3>Sécurité des données</h3>
+              <p class="store-safety-lead">
+                La protection des données commence par la manière dont l'app traite ta caméra et ton compte :
+              </p>
+              <ul class="store-safety-list">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.97-3.05 9.33-7 10-3.95-.67-7-5.03-7-10V6l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  <div>
+                    <strong>Aucune photo transmise</strong>
+                    <span>Le scan ML Kit reste 100 % sur ton téléphone, sans serveur tiers.</span>
+                  </div>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M8.5 12.5l2.3 2.3 4.7-5.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <div>
+                    <strong>Zéro publicité, zéro revente</strong>
+                    <span>Seuls ton email, pseudo et référence MVola servent à ton accès.</span>
+                  </div>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  <div>
+                    <strong>Échanges chiffrés (HTTPS)</strong>
+                    <span>Connexion Firebase Auth et validation MVola chiffrées.</span>
+                  </div>
+                </li>
+              </ul>
+              <a class="store-privacy-link" href="confidentialite.html">Voir la politique de confidentialité →</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ══════════ STACK CARDS FAÇON UNLOCKT (ARME / SONNE / RÉFLEXE / GRIMPE) ══════════ -->
+    <!-- ══════════ COMPAGNON INTERACTIF & 6 COULEURS ══════════ -->
+    <section class="companion-band">
+      <div class="container">
+        <div class="companion-stage">
+          <div class="companion-side">
+            <h2>Ton compagnon dort tant que tu dors.</h2>
+            <p>
+              Choisis ton compagnon (Piou, Mochi le chat, Bambou le panda ou Noisette le lapin)
+              et gagne des graines à chaque réveil validé.
+            </p>
+            <div class="species-row" role="group" aria-label="Choisir un compagnon">
+              <button class="chip-btn is-selected" type="button" data-species="chick">Piou · Poussin</button>
+              <button class="chip-btn" type="button" data-species="cat">Mochi · Chat</button>
+              <button class="chip-btn" type="button" data-species="panda">Bambou · Panda</button>
+              <button class="chip-btn" type="button" data-species="rabbit">Noisette · Lapin</button>
+            </div>
+          </div>
+
+          <button class="companion-orb" id="companion-orb" type="button" aria-label="Câliner le compagnon">
+            <div id="companion-svg-slot" aria-hidden="true"></div>
+            <span class="companion-bubble" id="companion-msg">Touche Piou !</span>
+          </button>
+
+          <div class="companion-side">
+            <h2>À tes couleurs, dès l'aube.</h2>
+            <p>
+              Un fond avoine reposant sans surcharge visuelle, et 6 couleurs d'accentuation
+              pour personnaliser toute l'interface à ton goût.
+            </p>
+            <div class="swatches-row" role="group" aria-label="Tester les couleurs d'accent">
+              <button class="swatch-dot is-selected" type="button" data-color="#141416" style="background:#141416;" aria-label="Encre"></button>
+              <button class="swatch-dot" type="button" data-color="#E85D3F" style="background:#E85D3F;" aria-label="Corail"></button>
+              <button class="swatch-dot" type="button" data-color="#4F8C67" style="background:#4F8C67;" aria-label="Sauge"></button>
+              <button class="swatch-dot" type="button" data-color="#3B6CE6" style="background:#3B6CE6;" aria-label="Cobalt"></button>
+              <button class="swatch-dot" type="button" data-color="#8B5CE6" style="background:#8B5CE6;" aria-label="Violet"></button>
+              <button class="swatch-dot" type="button" data-color="#E6508A" style="background:#E6508A;" aria-label="Rose"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ 4 ÉCRANS CLÉS EARLY ══════════ -->
     <section class="stack-section" id="etapes">
       <div class="container">
         <div class="stack-list">
-          <!-- Carte 1 : ARME -->
-          <article class="stack-card">
+          <!-- Carte 1 : GOOGLE ML KIT SCAN -->
+          <article class="stack-card" id="scan">
             <div class="stack-copy">
-              <div class="stack-word">ARME</div>
-              <p>Règle ton réveil sur le cadran Horizon en quelques secondes avant de dormir.</p>
-              <p class="stack-sub">Choisis les jours, ta musique personnelle ou notre sonnerie dual-tone, puis sélectionne ta mission.</p>
+              <span class="stack-pill">GOOGLE ML KIT · 100 % GRATUIT &amp; HORS LIGNE</span>
+              <div class="stack-word">SCANNE</div>
+              <p>Trouve un objet de la maison pour prouver que tu as quitté ton lit.</p>
+              <p class="stack-sub">
+                Pas besoin d'IA cloud payante ni de forfait internet : Early embarque Google ML Kit Image Labeling directement sur ton Android pour reconnaître cuillères, tasses, chaussures, livres ou lunettes en une seconde.
+              </p>
             </div>
             <div class="stack-visual">
               <div class="phone-shell">
                 <div class="phone-notch"></div>
-                <div class="phone-brand">Wake Up · Nuit d'Aube</div>
-                <div style="margin:auto 0; text-align:center;">
-                  <div style="display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(16,185,129,0.16);color:#10B981;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;">DANS 7 H 42</div>
-                  <div class="mono" style="font-size:3.2rem;font-weight:800;margin:0.65rem 0;">06:30</div>
-                  <div style="font-size:0.84rem;color:#B3C0D6;">Lun · Mar · Mer · Jeu · Ven</div>
+                <div style="text-align:center;margin-bottom:0.7rem;">
+                  <div style="font-size:0.74rem;color:var(--ink-2);">Lundi 7 décembre</div>
+                  <div class="mono" style="font-size:2.7rem;font-weight:800;line-height:1.02;">06:30</div>
+                  <div style="font-size:0.78rem;font-weight:700;margin-top:4px;">Piou dort tant que tu dors</div>
                 </div>
-                <div style="background:#FF5A1F;color:#fff;text-align:center;padding:0.8rem;border-radius:12px;font-weight:700;font-size:0.9rem;">
-                  Armer · Réflexe Éclair
+                <div class="phone-card">
+                  <div style="text-align:center;font-size:0.72rem;color:var(--ink-2);">Ton objet du jour</div>
+                  <div id="scan-prompt-title" style="text-align:center;font-weight:800;font-size:0.95rem;margin-top:2px;">
+                    Trouve et scanne une cuillère
+                  </div>
+                  <div class="scan-box">
+                    <span class="scan-corner tl"></span>
+                    <span class="scan-corner tr"></span>
+                    <span class="scan-corner bl"></span>
+                    <span class="scan-corner br"></span>
+                    <div class="scan-line"></div>
+                    <div id="scan-detected-label" class="mono" style="font-size:0.7rem;color:#EDEAE2;">Place l'objet dans le cadre</div>
+                  </div>
+                  <div class="scan-objects" role="group" aria-label="Simuler un objet Google ML Kit">
+                    <button class="scan-obj-btn is-active" type="button" data-prompt="une cuillère" data-ml="ML Kit : Spoon · 94 % ✓">Cuillère</button>
+                    <button class="scan-obj-btn" type="button" data-prompt="une tasse" data-ml="ML Kit : Coffee cup · 91 % ✓">Tasse</button>
+                    <button class="scan-obj-btn" type="button" data-prompt="un livre" data-ml="ML Kit : Book · 96 % ✓">Livre</button>
+                    <button class="scan-obj-btn" type="button" data-prompt="un clavier" data-ml="ML Kit : Keyboard · 95 % ✓">Clavier</button>
+                  </div>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Carte 2 : SONNE -->
+          <!-- Carte 2 : SONNE NATIF ANDROID -->
           <article class="stack-card">
             <div class="stack-copy">
-              <div class="stack-word stack-word--cobalt">SONNE</div>
-              <p>Moteur natif Android AlarmManager : impossible de le contourner en fermant l'app.</p>
-              <p class="stack-sub">Fonctionne écran verrouillé, application tuée ou après redémarrage du téléphone. Zéro faille.</p>
+              <span class="stack-pill">MOTEUR NATIF ANDROID</span>
+              <div class="stack-word stack-word--sage">SONNE</div>
+              <p>Alarme système verrouillée : fermer l'application ne coupe jamais la sonnerie.</p>
+              <p class="stack-sub">
+                Planifiée avec AlarmManager.setAlarmClock et reliée à un service audio dédié au volume maximum. Aucun bouton report ne vient saboter ton matin.
+              </p>
             </div>
             <div class="stack-visual">
               <div class="phone-shell">
                 <div class="phone-notch"></div>
-                <div class="phone-brand">Service Premier Plan</div>
-                <div style="background:#182235;border:1px solid #24324B;border-radius:16px;padding:1.1rem;margin:auto 0;display:grid;gap:0.75rem;">
-                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">Stream Audio</span><strong class="mono" style="color:#10B981;">ALARM MAX</strong></div>
-                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">WakeLock</span><strong class="mono" style="color:#60A5FA;">ACTIF</strong></div>
-                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:#B3C0D6;">Bouton Retour</span><strong class="mono" style="color:#FF5A1F;">VERROUILLÉ</strong></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.8rem;">
+                  <strong style="font-size:0.95rem;">Early · Service actif</strong>
+                  <span class="mono" style="font-size:0.7rem;padding:3px 9px;border-radius:999px;background:var(--surface-alt);color:var(--sage);font-weight:700;">ARME</span>
                 </div>
-                <div style="background:#182235;color:#F5F2EA;text-align:center;padding:0.8rem;border-radius:12px;font-weight:700;font-size:0.88rem;border:1px solid #35496C;">
-                  Seule la victoire coupe le son
+                <div class="phone-card" style="display:grid;gap:0.7rem;">
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:var(--ink-2);">Canal audio</span><strong class="mono">ALARM MAX</strong></div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:var(--ink-2);">Reconnaissance</span><strong class="mono" style="color:var(--sage);">ML KIT LOCAL</strong></div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.82rem;"><span style="color:var(--ink-2);">Bouton retour</span><strong class="mono" style="color:var(--coral);">VERROUILLÉ</strong></div>
+                </div>
+                <div style="margin-top:auto;background:var(--accent);color:#fff;text-align:center;padding:0.75rem;border-radius:999px;font-weight:700;font-size:0.85rem;">
+                  Le report est désactivé
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- Carte 3 : RÉFLEXE (JOUABLE EN DIRECT) -->
+          <!-- Carte 3 : RÉFLEXE ÉCLAIR (JOUABLE EN DIRECT) -->
           <article class="stack-card" id="demo-reflex">
             <div class="stack-copy">
-              <div class="stack-word stack-word--ember">RÉFLEXE</div>
-              <p>Un bouton apparaît très vite et disparaît en une fraction de seconde.</p>
-              <p class="stack-sub">Teste-le directement dans l'écran ci-contre : si tu rates tes vies, l'alarme continue de sonner sans s'arrêter.</p>
+              <span class="stack-pill">5 MISSIONS + SURPRISE</span>
+              <div class="stack-word stack-word--coral">JOUE</div>
+              <p>Envie de changer du scan ? Choisis Réflexe Éclair, Calcul, Marche ou Mémoire.</p>
+              <p class="stack-sub">
+                Teste Réflexe Éclair ci-contre : si tu rates tes 3 vies, l'alarme continue de sonner jusqu'à ta réussite.
+              </p>
             </div>
             <div class="stack-visual">
               <div class="phone-shell">
@@ -266,7 +490,7 @@
                 <div class="demo-arena" id="demo-arena">
                   <div class="demo-msg" id="demo-overlay">
                     <p id="demo-overlay-text">Appuie sur la cible éclair avant qu'elle disparaisse.</p>
-                    <button class="btn-pill btn-pill--ember" id="demo-start" type="button" style="min-height:42px;padding:0.55rem 1.25rem;font-size:0.86rem;">
+                    <button class="btn-pill btn-pill--coral" id="demo-start" type="button" style="min-height:42px;padding:0.55rem 1.25rem;font-size:0.86rem;">
                       Lancer la démo
                     </button>
                   </div>
@@ -276,68 +500,55 @@
             </div>
           </article>
 
-          <!-- Carte 4 : GRIMPE -->
+          <!-- Carte 4 : BILAN & GRILLE HEBDO (CAPTURE RÉELLE) -->
           <article class="stack-card">
             <div class="stack-copy">
-              <div class="stack-word">GRIMPE</div>
-              <p>Chaque réveil réussi protège ta chaîne et augmente ton score de flammes.</p>
-              <p class="stack-sub">Passe de Braise à Légende, utilise tes gels en cas d'imprévu et domine le classement en ligne.</p>
+              <span class="stack-pill">SUIVI &amp; HABITUDE</span>
+              <div class="stack-word">PROGRESSE</div>
+              <p>Observe ton heure moyenne de lever et ta série sur les 7 derniers jours.</p>
+              <p class="stack-sub">
+                Chaque matin validé nourrit Piou en graines et allonge ta série sans distraction inutile.
+              </p>
             </div>
             <div class="stack-visual">
-              <div class="phone-shell">
-                <div class="phone-notch"></div>
-                <div class="phone-brand">Classement des flammes</div>
-                <div style="display:grid;gap:0.6rem;margin:auto 0;">
-                  <div style="display:flex;justify-content:space-between;align-items:center;background:#182235;padding:0.75rem 0.9rem;border-radius:12px;border:1px solid #F59E0B;">
-                    <span class="mono" style="color:#F59E0B;font-weight:700;">#1 Miora</span>
-                    <span class="mono" style="font-weight:700;">420 pts</span>
-                  </div>
-                  <div style="display:flex;justify-content:space-between;align-items:center;background:rgba(59,130,246,0.18);padding:0.75rem 0.9rem;border-radius:12px;border:1px solid #3B82F6;">
-                    <span class="mono" style="color:#60A5FA;font-weight:700;">#2 Toi</span>
-                    <span class="mono" style="font-weight:700;">310 pts</span>
-                  </div>
-                  <div style="display:flex;justify-content:space-between;align-items:center;background:#182235;padding:0.75rem 0.9rem;border-radius:12px;">
-                    <span class="mono" style="color:#B3C0D6;">#3 Hery</span>
-                    <span class="mono">260 pts</span>
-                  </div>
-                </div>
-                <div style="background:#00B92B;color:#0d0d0d;text-align:center;padding:0.75rem;border-radius:12px;font-weight:800;font-size:0.86rem;">
-                  Chaîne : 12 jours d'affilée
-                </div>
-              </div>
+              <button class="phone-shell phone-shell--screen" type="button" data-screen-index="3" aria-label="Agrandir l'écran Ton bilan">
+                <img src="assets/screens/04-bilan.png" alt="Écran Ton bilan dans Early : 12 jours de série, lever moyen 6:34 et graphique sur 7 jours" width="780" height="1688" loading="lazy" />
+              </button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ══════════ FIABILITÉ GARANTIE ══════════ -->
+    <!-- ══════════ FIABILITÉ & PRIVÉ ══════════ -->
     <section class="trust-band">
       <div class="container">
         <div class="trust-pill-box">
-          <h2>Fiabilité garantie</h2>
+          <h2>Privé par conception, gratuit pour toujours côté scan</h2>
           <p>
-            Zéro publicité, zéro revente de données, fonctionnement 100 % hors ligne pour l'alarme et les défis.
-            Le classement en ligne est vérifié côté serveur contre la triche.
+            Contrairement aux applications utilisant une IA cloud coûteuse, le scanner d'objets Google ML Kit
+            fonctionne 100 % sur ton téléphone : aucune photo n'est envoyée sur un serveur, aucune publicité,
+            et aucun abonnement requis pour payer des requêtes API.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- ══════════ BENTO 2 COLONNES : CADRAN + TARIF MVOLA ══════════ -->
+    <!-- ══════════ BENTO : DESIGN & TARIF MVOLA ══════════ -->
     <section class="container" id="tarif">
       <div class="bento-two">
         <div class="bento-card">
           <div>
-            <h2>Nuit d'Aube &amp; Matin Clair</h2>
+            <h2>Chaleur avoine &amp; zéro bruit visuel</h2>
             <p>
-              Deux thèmes pensés pour tes yeux : obsidienne douce à 6 h du matin et porcelaine chaude en journée,
-              avec chiffres tabulaires et cibles tactiles larges.
+              Une palette reposante pensée pour le réveil : crème avoine (#F4F1EA), cartes blanches nettes,
+              compagnon attachant et un seul accent de couleur personnalisable.
             </p>
           </div>
-          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
-            <span class="mono" style="padding:0.5rem 0.9rem;border-radius:999px;background:#070B12;color:#F5F2EA;font-size:0.8rem;">Nuit d'Aube · #070B12</span>
-            <span class="mono" style="padding:0.5rem 0.9rem;border-radius:999px;background:#F3EFE6;color:#111622;border:1px solid #DCD3C1;font-size:0.8rem;">Matin Clair · #F3EFE6</span>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <span class="mono" style="padding:0.45rem 0.85rem;border-radius:999px;background:#F4F1EA;color:#141416;border:1px solid var(--border-strong);font-size:0.78rem;">Avoine · #F4F1EA</span>
+            <span class="mono" style="padding:0.45rem 0.85rem;border-radius:999px;background:#141416;color:#FFFFFF;font-size:0.78rem;">Encre · #141416</span>
+            <span class="mono" style="padding:0.45rem 0.85rem;border-radius:999px;background:#E85D3F;color:#FFFFFF;font-size:0.78rem;">Corail · #E85D3F</span>
           </div>
         </div>
 
@@ -350,43 +561,53 @@
           </div>
           <div class="receipt-mini">
             <div class="receipt-mini-row"><span>Essai de départ</span><span>1 mois offert</span></div>
-            <div class="receipt-mini-row"><span>6 défis + gels + classement</span><span>inclus</span></div>
+            <div class="receipt-mini-row"><span>Scan Google ML Kit (local)</span><span>gratuit</span></div>
+            <div class="receipt-mini-row"><span>Missions + Piou + Bilan</span><span>inclus</span></div>
             <div class="receipt-mini-total">
               <span>TOTAL</span>
               <span>5 000 Ar / mois</span>
             </div>
           </div>
-          <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+          <a class="btn-pill btn-pill--dark js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
             Démarrer mon essai gratuit
           </a>
         </div>
       </div>
     </section>
 
-    <!-- ══════════ GUIDE DES DÉFIS (CAROUSEL STYLE UNLOCKT) ══════════ -->
+    <!-- ══════════ GUIDE DES MISSIONS ══════════ -->
     <section class="guide-section" id="defis">
       <div class="container">
         <div class="guide-head">
-          <h2>Guide des défis Wake Up</h2>
+          <h2>Toutes les missions Early</h2>
           <div class="guide-controls">
-            <button class="guide-btn" id="guide-prev" type="button" aria-label="Défi précédent">←</button>
-            <button class="guide-btn" id="guide-next" type="button" aria-label="Défi suivant">→</button>
+            <button class="guide-btn" id="guide-prev" type="button" aria-label="Mission précédente">←</button>
+            <button class="guide-btn" id="guide-next" type="button" aria-label="Mission suivante">→</button>
           </div>
         </div>
 
         <div class="guide-track" id="guide-track">
-          <article class="guide-card" style="border-color: var(--ember);">
+          <article class="guide-card" style="border-color: var(--coral);">
             <div>
-              <span class="guide-tag guide-tag--new">01 · NOUVEAU</span>
-              <h3>Réflexe Éclair</h3>
-              <p>Attrape 6 à 12 cibles éphémères (450–900 ms) avant qu'elles disparaissent.</p>
+              <span class="guide-tag guide-tag--new">01 · GOOGLE ML KIT</span>
+              <h3>Objet surprise</h3>
+              <p>Trouve et filme une cuillère, une tasse, une chaussure ou des lunettes pour couper l'alarme. Gratuit &amp; 100 % hors ligne.</p>
             </div>
-            <span class="mono" style="font-size:0.78rem;color:var(--ember);">Vitesse &amp; précision</span>
+            <span class="mono" style="font-size:0.78rem;color:var(--coral);">Vision embarquée</span>
           </article>
 
           <article class="guide-card">
             <div>
-              <span class="guide-tag">02 · LOGIQUE</span>
+              <span class="guide-tag">02 · AGILITÉ</span>
+              <h3>Réflexe Éclair</h3>
+              <p>Attrape 6 à 12 cibles éphémères (450–900 ms) avant qu'elles disparaissent.</p>
+            </div>
+            <span class="mono" style="font-size:0.78rem;color:var(--muted);">Vitesse &amp; précision</span>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <span class="guide-tag">03 · LOGIQUE</span>
               <h3>Calcul mental</h3>
               <p>Résous une série d'additions, soustractions ou multiplications pour réveiller le cortex.</p>
             </div>
@@ -395,34 +616,16 @@
 
           <article class="guide-card">
             <div>
-              <span class="guide-tag">03 · CADENCE</span>
-              <h3>Taps rapides</h3>
-              <p>Frappe l'écran à pleine vitesse jusqu'à remplir l'anneau d'énergie.</p>
-            </div>
-            <span class="mono" style="font-size:0.78rem;color:var(--muted);">30 à 90 appuis</span>
-          </article>
-
-          <article class="guide-card">
-            <div>
-              <span class="guide-tag">04 · MOUVEMENT</span>
-              <h3>Secouer</h3>
-              <p>Secoue vigoureusement le téléphone devant l'accéléromètre jusqu'à l'objectif.</p>
-            </div>
-            <span class="mono" style="font-size:0.78rem;color:var(--muted);">Capteur natif</span>
-          </article>
-
-          <article class="guide-card">
-            <div>
-              <span class="guide-tag">05 · ACTION</span>
+              <span class="guide-tag">04 · ACTION</span>
               <h3>Marche active</h3>
-              <p>Sors du lit et marche réellement : le capteur détecte tes pas sans permission complexe.</p>
+              <p>Sors du lit et marche réellement : le capteur détecte tes pas sans quitter l'app.</p>
             </div>
             <span class="mono" style="font-size:0.78rem;color:var(--muted);">35 à 100 pas</span>
           </article>
 
           <article class="guide-card">
             <div>
-              <span class="guide-tag">06 · MÉMOIRE</span>
+              <span class="guide-tag">05 · MÉMOIRE</span>
               <h3>Séquence couleur</h3>
               <p>Retiens l'ordre lumineux et rejoue la combinaison exacte sous la pression du réveil.</p>
             </div>
@@ -431,11 +634,11 @@
 
           <article class="guide-card">
             <div>
-              <span class="guide-tag">07 · ALÉATOIRE</span>
+              <span class="guide-tag">06 · SURPRISE</span>
               <h3>Mode Surprise</h3>
-              <p>Tire un défi au hasard chaque matin pour éviter toute routine.</p>
+              <p>Tire une épreuve différente au hasard chaque matin pour éviter la routine.</p>
             </div>
-            <span class="mono" style="font-size:0.78rem;color:var(--cobalt);">6 épreuves</span>
+            <span class="mono" style="font-size:0.78rem;color:var(--sage);">Aléatoire</span>
           </article>
         </div>
       </div>
@@ -445,25 +648,25 @@
     <section class="faq-section" id="faq">
       <div class="container--narrow">
         <div class="faq-head">
-          <h2>Tout ce qu'il faut savoir</h2>
+          <h2>Questions fréquentes</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>Comment installer l'APK sur Android ?</summary>
-            <p>Appuie sur « Télécharger l'APK », ouvre le fichier wake-up.apk téléchargé et autorise l'installation depuis ton navigateur. Crée ensuite ton pseudo pour lancer ton mois d'essai gratuit.</p>
+            <summary>Comment fonctionne le scanner d'objets sans internet ni IA payante ?</summary>
+            <p>Early utilise Google ML Kit Image Labeling embarqué directement dans l'application Android. Le modèle analyse l'image sur ton téléphone hors ligne — aucune photo n'est envoyée sur internet et tu n'as besoin d'aucune clé IA.</p>
           </details>
           <details class="faq-item">
-            <summary>L'alarme sonne-t-elle vraiment si je tue l'application ?</summary>
-            <p>Oui. Wake Up planifie une vraie alarme système Android (AlarmManager.setAlarmClock) reliée à un service audio dédié qui sonne même écran éteint ou après redémarrage.</p>
+            <summary>Comment installer Early v0.4.0 sur Android ?</summary>
+            <p>Appuie sur « Télécharger Early APK », ouvre le fichier wake-up.apk téléchargé et autorise l'installation depuis ton navigateur. Crée ensuite ton compte pour profiter de ton mois d'essai gratuit.</p>
           </details>
           <details class="faq-item">
-            <summary>Comment fonctionne le nouveau mini-jeu Réflexe Éclair ?</summary>
-            <p>Un bouton cible s'affiche très brièvement (450 à 900 ms) à un endroit aléatoire. Tu dois appuyer dessus avant qu'il disparaisse. Si tu perds tes vies, la tentative redémarre et l'alarme continue de sonner jusqu'à ta réussite.</p>
+            <summary>L'alarme sonne-t-elle vraiment si je ferme l'application ?</summary>
+            <p>Oui. Early planifie une vraie alarme système Android (AlarmManager.setAlarmClock) reliée à un service audio dédié qui sonne même écran verrouillé ou après redémarrage.</p>
           </details>
           <details class="faq-item">
             <summary>Comment payer avec MVola et protéger mes données ?</summary>
-            <p>Dans l'app, le bouton « Payer » pré-compose le code MVola automatiquement. Envoie simplement ta référence SMS pour activer le mois. Aucun code secret n'est jamais demandé. Consulte la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+            <p>Dans l'app, le bouton « Payer via MVola » pré-compose le code USSD automatiquement. Envoie simplement ta référence SMS pour valider ton mois. Consulte la <a href="confidentialite.html">politique de confidentialité</a>.</p>
           </details>
         </div>
       </div>
@@ -472,10 +675,10 @@
     <!-- ══════════ CALLOUT FINAL ══════════ -->
     <section class="callout">
       <div class="container">
-        <h2>PRÊT À TE RÉVEILLER DU PREMIER COUP ?</h2>
+        <h2>PRÊT À RÉVEILLER PIOU DEMAIN MATIN ?</h2>
         <div style="display:flex;justify-content:center;">
-          <a class="btn-pill btn-pill--green js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
-            Télécharger Wake Up maintenant
+          <a class="btn-pill btn-pill--dark js-download" href="https://github.com/aliceicee0-tech/wake-up-site/releases/latest/download/wake-up.apk">
+            Télécharger Early v0.4.0
           </a>
         </div>
       </div>
@@ -486,12 +689,12 @@
     <div class="container">
       <div class="footer-grid">
         <a class="brand" href="#top">
-          <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
-            <path d="M60 6 C 67 21 80 28 86 42 C 92 54 95 62 94 74 C 93 93 78 105 60 105 C 42 105 27 93 26 74 C 25 62 28 54 34 42 C 40 28 53 21 60 6 Z" fill="#2563EB"/>
-          </svg>
-          <span>wakeuperly.com</span>
+          <img class="brand-icon" src="assets/icon.png" alt="Logo soleil Early" />
+          <span>Early · wakeuperly.com</span>
         </a>
         <nav class="footer-links" aria-label="Liens pied de page">
+          <a href="#apercu">Aperçu Play Store</a>
+          <a href="#scan">Scan ML Kit</a>
           <a href="#etapes">Comment ça marche</a>
           <a href="#defis">Défis</a>
           <a href="#tarif">Tarif MVola</a>
@@ -500,14 +703,36 @@
         </nav>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Wake Up · v0.3.0</span>
+        <span>© <span id="year">2026</span> Early · v0.4.0</span>
         <span>Conçu et développé à Madagascar</span>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="js/flamy3d.js" defer></script>
+  <!-- Lightbox plein écran façon Play Store -->
+  <div class="lightbox" id="store-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <div class="lightbox-meta">
+          <strong id="lightbox-title">1 · Accueil &amp; Réveils</strong>
+          <span class="mono" id="lightbox-counter">1 / 6</span>
+        </div>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Fermer l'aperçu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" type="button" aria-label="Capture précédente">←</button>
+        <img class="lightbox-img" id="lightbox-img" src="assets/screens/01-accueil.png" alt="Capture d'écran Early" />
+        <button class="lightbox-nav lightbox-nav--next" id="lightbox-next" type="button" aria-label="Capture suivante">→</button>
+      </div>
+
+      <p class="lightbox-caption" id="lightbox-caption">Prochain réveil, série en cours et statut de Piou.</p>
+    </div>
+  </div>
+
   <script src="js/main.js" defer></script>
 </body>
 </html>

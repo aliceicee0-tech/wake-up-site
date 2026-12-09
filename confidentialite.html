@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Politique de confidentialité — Wake Up</title>
-  <meta name="description" content="Politique de confidentialité de l'application Wake Up : données collectées, usage, sécurité, vos droits." />
+  <title>Politique de confidentialité — Early</title>
+  <meta name="description" content="Politique de confidentialité de l'application Early : caméra hors ligne Google ML Kit, données collectées, usage, sécurité et droits." />
   <meta name="robots" content="noindex" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <style>
     .policy { max-width: 46rem; margin: 3rem auto 5rem; }
-    .policy h1 { font-family: var(--font-display); font-size: 2.6rem; font-weight: 900; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .policy h1 { font-family: var(--font-condensed); font-size: 2.6rem; font-weight: 900; text-transform: uppercase; margin-bottom: 0.4rem; }
     .policy .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 2.5rem; }
     .policy h2 { font-size: 1.25rem; margin: 2.2rem 0 0.7rem; }
     .policy p, .policy li { color: var(--ink-2); font-size: 0.96rem; line-height: 1.65; }
@@ -35,7 +35,7 @@
     </a>
 
     <h1>Politique de confidentialité</h1>
-    <p class="meta">Dernière mise à jour : décembre 2026 · Wake Up v0.3.0</p>
+    <p class="meta">Dernière mise à jour : décembre 2026 · Early v0.4.0</p>
 
     <h2>En bref</h2>
     <p>
@@ -45,55 +45,47 @@
       ni aucun traceur tiers.
     </p>
 
-    <h2>1. Données collectées par l'application</h2>
+    <h2>1. Caméra et Google ML Kit (100 % sur l'appareil)</h2>
+    <p>
+      Lorsque tu utilises la mission « Scanner un objet de la maison », la caméra
+      est analysée localement sur ton téléphone grâce à <strong>Google ML Kit Image Labeling</strong>.
+      <strong>Aucune image ni aucune vidéo n'est jamais envoyée, stockée ou transmise sur un serveur externe.</strong>
+    </p>
+
+    <h2>2. Données collectées par l'application</h2>
     <ul>
       <li><strong>Email et mot de passe</strong> — utilisés uniquement pour ton compte (authentification gérée par Google Firebase Authentication). Le mot de passe est stocké chiffré par Firebase ; nous n'y avons jamais accès.</li>
-      <li><strong>Pseudo</strong> — le nom visible au classement. Il peut être différent de ton identité réelle.</li>
-      <li><strong>Statistiques d'utilisation</strong> — streak, missions réussies, flammes. Stockées localement sur ton téléphone, et agrégées sans information personnelle.</li>
-      <li><strong>Référence de transaction MVola</strong> — envoyée uniquement quand tu paies le Premium, pour valider ton paiement. Nous ne stockons jamais ton code secret, ton solde ni tes informations bancaires.</li>
+      <li><strong>Pseudo</strong> — ton prénom ou pseudo associé au compte.</li>
+      <li><strong>Statistiques d'utilisation</strong> — série de réveils, bilan hebdomadaire, graines du compagnon. Stockées localement sur ton téléphone, et agrégées sans information personnelle.</li>
+      <li><strong>Référence de transaction MVola</strong> — envoyée uniquement quand tu paies Early Premium, pour valider ton paiement. Nous ne stockons jamais ton code secret, ton solde ni tes informations bancaires.</li>
     </ul>
 
-    <h2>2. Données stockées sur ton téléphone</h2>
+    <h2>3. Données stockées sur ton téléphone</h2>
     <p>
-      L'heure de ton alarme, tes préférences (thème, difficulté) et ton streak
-      restent dans la mémoire locale du téléphone. Tu peux tout effacer en
+      Tes réveils, ton compagnon (Piou, Mochi, Bambou ou Noisette), ta couleur d'accent
+      et ton bilan restent dans la mémoire locale du téléphone. Tu peux tout effacer en
       te déconnectant ou en désinstallant l'application.
     </p>
 
-    <h2>3. Où sont hébergées les données</h2>
+    <h2>4. Où sont hébergées les données</h2>
     <ul>
       <li>Comptes : <strong>Google Firebase Authentication</strong> (UE/États-Unis)</li>
       <li>Abonnements et paiements : <strong>Google Cloud Firestore</strong>, via notre backend sécurisé</li>
       <li>Site web : hébergement statique (GitHub Pages). Le site charge des polices Google Fonts, qui ne reçoit aucune donnée personnelle.</li>
     </ul>
 
-    <h2>4. Sécurité</h2>
+    <h2>5. Sécurité &amp; Tes droits</h2>
     <p>
-      Les communications entre l'application et nos serveurs sont chiffrées
-      (HTTPS) et authentifiées par ton token de session Firebase. Seule
-      l'équipe Wake Up peut accéder aux données de paiement, uniquement pour
-      valider les abonnements.
-    </p>
-
-    <h2>5. Tes droits</h2>
-    <p>
-      Tu peux demander à tout moment la suppression de ton compte et de
-      toutes tes données en écrivant à
-      <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>.
-      La suppression est effective sous 7 jours. Tu peux aussi simplement
-      désinstaller l'application : les données locales disparaissent avec elle.
+      Les communications entre Early et nos serveurs sont chiffrées (HTTPS).
+      Tu peux demander à tout moment la suppression de ton compte et de toutes tes données
+      en écrivant à <a href="mailto:sypherhack@gmail.com">sypherhack@gmail.com</a>.
+      La suppression est effective sous 7 jours.
     </p>
 
     <h2>6. Enfants</h2>
     <p>
-      Wake Up n'est pas destinée aux enfants de moins de 13 ans. Aucune donnée
+      Early n'est pas destinée aux enfants de moins de 13 ans. Aucune donnée
       n'est collectée sciemment auprès d'eux.
-    </p>
-
-    <h2>7. Modifications</h2>
-    <p>
-      Cette politique peut évoluer avec l'application. Toute modification
-      substantielle sera signalée dans l'application et sur cette page.
     </p>
 
     <h2>Contact</h2>
@@ -105,7 +97,7 @@
 
   <footer class="footer">
     <div class="container footer-bottom">
-      <span>© <span id="year">2026</span> Wake Up</span>
+      <span>© <span id="year">2026</span> Early</span>
       <span>Conçu et développé à Madagascar</span>
     </div>
   </footer>
